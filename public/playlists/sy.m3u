@@ -14,12 +14,18 @@ http://asima.out.airtime.pro:8000/asima_a
 https://stream.damasradio.fm/radio
 #EXTINF:-1 tvg-id="c55e3a0e-c091-4277-ab32-0f932fb44be4" group-title="Syrian Arab Republic",denge cudi
 https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u
+#EXTINF:-1 tvg-id="c48536e3-8c8a-4b0f-ab5d-832aa1a335ab" group-title="Syrian Arab Republic",Djinni Radio
+https://stream.radiojar.com/x80daa284bkvv
 #EXTINF:-1 tvg-id="261a7a31-985c-4561-9bc3-fa3b35d3a3ab" tvg-logo="https://www.emaarradio.com/images/logo.png" group-title="Syrian Arab Republic",Emaar FM Radio
 https://stream-149.zeno.fm/4luag56o066uv
 #EXTINF:-1 tvg-id="e4a94337-23a0-46b0-98c2-6ae806282d09" tvg-logo="https://www.emaarradio.com/images/logo.png" group-title="Syrian Arab Republic",Emaar FM Radio
 https://stream-156.zeno.fm/4luag56o066uv
+#EXTINF:-1 tvg-id="0d9da615-9695-4fa4-b3a7-c904e63deddc" group-title="Syrian Arab Republic",EmaarFM
+https://stream.zeno.fm/4luag56o066uv
 #EXTINF:-1 tvg-id="fc84a35e-04a1-4e33-915e-ffb155d5c0b4" group-title="Syrian Arab Republic",Farah FM
 https://radio.farah.fm/
+#EXTINF:-1 tvg-id="cb933516-5be9-4578-af9f-5c79fb9f6750" group-title="Syrian Arab Republic",Middle East Agape Radio - صوت المحبة الشرق الأوسط
+https://stream.zeno.fm/sb6wmu58938uv
 #EXTINF:-1 tvg-id="2de8dd41-665a-4884-8a67-d7a5e6add113" tvg-logo="https://nasaem.fm/wp-content/uploads/2019/12/cropped-Logo55.jpg" group-title="Syrian Arab Republic",Nasaem Syria Radio | Breezes Syria
 https://stream-69.zeno.fm/u1wbm3k7gxquv
 #EXTINF:-1 tvg-id="d63b25d7-8a41-4feb-a0eb-64303c8b1c3a" tvg-logo="https://cdn-profiles.tunein.com/s205216/images/logod.jpg" group-title="Syrian Arab Republic",Orman Radio Jabal Alarab
