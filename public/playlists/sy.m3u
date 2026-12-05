@@ -10,8 +10,6 @@ https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8
 http://edge.mixlr.com/channel/qtgru
 #EXTINF:-1 tvg-id="07f54ac3-ef7d-4d27-9466-1a5fafcc5130" tvg-logo="https://www.asima-online.net/wp-content/uploads/2020/06/cropped-logo-asima-180x180.png" group-title="Syrian Arab Republic",Asima Online Radio
 http://asima.out.airtime.pro:8000/asima_a
-#EXTINF:-1 tvg-id="2eb104a6-a4a7-427e-a171-40836325624a" tvg-logo="https://damasradio.fm/wp-content/uploads/2026/01/logo-red.svg" group-title="Syrian Arab Republic",Damascus Radio إذاعة دمشق
-https://stream.damasradio.fm/radio
 #EXTINF:-1 tvg-id="c55e3a0e-c091-4277-ab32-0f932fb44be4" group-title="Syrian Arab Republic",denge cudi
 https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u
 #EXTINF:-1 tvg-id="c48536e3-8c8a-4b0f-ab5d-832aa1a335ab" group-title="Syrian Arab Republic",Djinni Radio
