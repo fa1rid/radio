@@ -56,6 +56,8 @@ https://stream2.syria.fm/syriatv1live/syriatv_audio/icecast.audio
 https://stream.zeno.fm/xbohf8qf5uauv
 #EXTINF:-1 tvg-id="38c40311-b865-420c-bf63-d7ec13373048" group-title="Syrian Arab Republic",Version FM – فيرجن إف إم
 https://versionfm.com/live/stream
+#EXTINF:-1 tvg-id="ad0d5f19-4d5f-4db7-8d1d-28b40a2a8ac4" tvg-logo="https://assets.laut.fm/3bf9ca22066768f1c5f0548458504c8b?t=_120x120" group-title="Syrian Arab Republic",Vetrof FM
+https://vetroffm.stream.laut.fm/vetroffm
 #EXTINF:-1 tvg-id="8df57233-b159-4677-8021-a651d0ea25d9" tvg-logo="https://awwabradio.com/icon-zaman.png" group-title="Syrian Arab Republic",أوّاب زمان دمشق - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Damascus
 https://awwabradio.com/damascus-z
 #EXTINF:-1 tvg-id="82a5c307-2dd2-4166-a455-11866a40be3b" tvg-logo="https://stream-tools.zenomedia.com/content/users/09706dc2-e6a6-47f9-ba2a-48f3f5c08baf/image/?u=1793260023135" group-title="Syrian Arab Republic",عبد الله سراج الدين
